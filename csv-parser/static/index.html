@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Class Pulse</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="shell">
+      <nav class="topbar">
+        <a class="brand" href="#" aria-label="Class Pulse home">
+          <span class="brand-mark">CP</span>
+          <span>Class Pulse</span>
+        </a>
+        <div class="section-tabs" role="tablist" aria-label="Filter by section">
+          <button class="tab active" data-section="All">All sections</button>
+          <button class="tab" data-section="7">Section 7</button>
+          <button class="tab" data-section="8">Section 8</button>
+          <button class="tab" data-section="9">Section 9</button>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Student preference report · 2026</p>
+          <h1>Meet the class <span>behind the data.</span></h1>
+          <p class="hero-copy">Explore shared tastes, discover patterns, and find your closest classmates.</p>
+        </div>
+        <div class="hero-badge">
+          <strong id="responseCount">—</strong>
+          <span>responses</span>
+        </div>
+      </header>
+
+      <section class="metric-grid" aria-label="Class averages">
+        <article class="metric-card">
+          <div class="metric-icon coral">Zz</div>
+          <div>
+            <p>Average sleep</p>
+            <strong><span id="avgSleep">—</span> hrs</strong>
+          </div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon blue">◷</div>
+          <div>
+            <p>Screen time</p>
+            <strong><span id="avgScreen">—</span> hrs/day</strong>
+          </div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-icon yellow">↗</div>
+          <div>
+            <p>Average commute</p>
+            <strong><span id="avgCommute">—</span> min</strong>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel section-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker">Community</p>
+              <h2>Section mix</h2>
+            </div>
+          </div>
+          <div class="section-bars" id="sectionBars"></div>
+        </div>
+
+        <div class="panel winner-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="kicker">Favorite voice</p>
+              <h2 id="winnerLabel">Top singer</h2>
+            </div>
+            <span class="mini-badge">#1</span>
+          </div>
+          <div class="winner-content">
+            <div class="winner-ring" id="winnerRing">
+              <span id="winnerPercent">—</span>
+            </div>
+            <div>
+              <p id="winnerCount">votes</p>
+              <strong id="winnerName">Loading</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="preferences" aria-labelledby="preferenceTitle">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">The quick read</p>
+            <h2 id="preferenceTitle">What the class loves</h2>
+          </div>
+        </div>
+        <div class="preference-grid" id="preferenceGrid"></div>
+      </section>
+
+      <section class="compatibility" aria-labelledby="compatibilityTitle">
+        <div class="compat-copy">
+          <p class="kicker">Compatibility finder</p>
+          <h2 id="compatibilityTitle">Find your class match.</h2>
+          <p>Choose a student profile to compare habits, preferences, and shared interests.</p>
+          <label for="studentSelect">Student profile</label>
+          <select id="studentSelect"></select>
+          <button class="match-button" id="findMatches" type="button">
+            Find my matches <span>→</span>
+          </button>
+        </div>
+        <div class="matches" id="matches">
+          <div class="empty-state">
+            <div class="orbit"><span></span></div>
+            <p>Choose a student to reveal your best matches.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
